@@ -1,0 +1,1 @@
+Summarizes HTTP cache errors from git diff or journald streams into tab-separated rows, skipping lines starting with #.
